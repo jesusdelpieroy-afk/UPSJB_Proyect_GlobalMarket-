@@ -16,6 +16,7 @@
   <link rel="stylesheet" href="{{ asset('css/bootstrap-icons.min.css') }}">
   <link rel="stylesheet" href="{{ asset('css/custom.css') }}">
   <link rel="stylesheet" href="{{ asset('css/pagos.css') }}">
+  @stack('styles')
 </head>
 <body>
 
